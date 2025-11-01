@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on building my logic sense00 in DSA.
+- 🔭 I’m currently working on building my logic sense in DSA.
 - 🌱 I’m currently learning Machine Learning.
 
 <!--
