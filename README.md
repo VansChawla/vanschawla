@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on building my logic sense00 in DSA.
+- 🌱 I’m currently learning Machine Learning.
+
 <!--
 **VansChawla/vanschawla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
