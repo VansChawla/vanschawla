@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-- 🔭 I’m currently working on building my logic sense in DSA.
-- 🌱 I’m currently learning Machine Learning.
+- 🔭 I’m trying to build my logic sense by daily solve one problem of DSA on leetcode.
+- 🌱 I’m also doing Machine Learning stuff.
 
 <!--
 **VansChawla/vanschawla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
